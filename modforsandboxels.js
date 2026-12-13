@@ -1,5 +1,3 @@
-// Sandboxels Mod Constructor v2
-
 elements.Conductive_gas = {
     color: "#a16915",
     behavior: behaviors.GAS,
@@ -9,7 +7,7 @@ elements.Conductive_gas = {
     tempHigh: 2345,
     stateHigh: "fire",
     tempLow: -245,
-    stateLow: "Liquid_conductive_gas",
+    stateLow: "ice",
     burn: 100,
     burnTime: 100,
     fireColor: "FF0000",
